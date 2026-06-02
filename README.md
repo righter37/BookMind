@@ -16,6 +16,7 @@
 | **MCP 集成** | RAG 能力封装为标准 MCP Server，兼容 Claude Desktop、GitHub Copilot 等 |
 | **评测验证** | 自建评测框架，300+ 本书 10+ 种类型，**Rerank@5 = 95%** |
 | **Session 持久化** | 对话历史跨进程恢复，`/new` 归档旧会话 |
+| **TTS 朗读** | lue + Microsoft Edge TTS，弹出独立终端窗口朗读，支持调速/翻页/书签 |
 | **可拓展** | FastAPI + WebSocket 服务端预留 ESP32-S3 语音交互接口 |
 
 ---
@@ -110,11 +111,23 @@ venv\Scripts\playwright install chromium
 
 ### 6. 配置 lue TTS（WSL 环境）
 
+lue 是一个 TUI 听书播放器，通过 Microsoft Edge TTS 实现高质量语音朗读，支持翻页、调速、书签等操作。
+
 ```bash
-# WSL Ubuntu-22.04 内执行
-pip install lue edge-tts
-# 安装到 ~/lue-wslenv/
+# 在 WSL Ubuntu-22.04 内执行
+python3 -m venv ~/lue-wslenv
+~/lue-wslenv/bin/pip install lue edge-tts
 ```
+
+> ⚠️ **必须使用 WSL Ubuntu-22.04**（不能是 docker-desktop），且必须用虚拟环境内的 Python 启动，否则缺少 edge-tts 依赖。
+
+**使用说明：**
+- Agent 调用 `play_book` 后会弹出新的 Windows Terminal 窗口运行 lue
+- 首次播放有 **5-10 秒** Edge TTS 预热延迟，属正常现象
+- 界面出现后按 **Shift 切换为英文输入法**，再按 `p` 开始朗读
+- 常用快捷键：`p` 播放/暂停，`[` / `]` 调速，`←` / `→` 翻页
+
+**支持格式：** `.epub` `.pdf` `.txt` `.docx` `.html` `.rtf` `.md`（不支持 `.mobi`，需先转换）
 
 ---
 
