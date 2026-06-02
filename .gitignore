@@ -1,0 +1,42 @@
+# 模型文件（太大）
+models/
+
+# 书库和索引
+books/
+index/
+
+# 对话历史和日志
+.sessions/
+.transcripts/
+eval_logs/
+
+# 数据库和 Cookie
+*.db
+tools/.zlibrary_cookies.json
+tools/.jiuemo_cookies.json
+tools/.zlib_profile/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 服务器日志
+server.log
+server_err.log
+
+# 环境变量
+.env
+learn-claude-code-main/.env
+
+# IDE
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log
