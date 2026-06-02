@@ -16,7 +16,7 @@
 | **MCP 集成** | RAG 能力封装为标准 MCP Server，兼容 Claude Desktop、GitHub Copilot 等 |
 | **评测验证** | 自建评测框架，300+ 本书 10+ 种类型，**Rerank@5 = 95%** |
 | **Session 持久化** | 对话历史跨进程恢复，`/new` 归档旧会话 |
-| **TTS 朗读** | lue + Microsoft Edge TTS，弹出独立终端窗口朗读，支持调速/翻页/书签 |
+| **TTS 朗读** | lue + Edge TTS（默认）或 **GPT-SoVITS 声音克隆**（本地推理，任意音色），支持调速/翻页/书签 |
 | **可拓展** | FastAPI + WebSocket 服务端预留 ESP32-S3 语音交互接口 |
 
 ---
@@ -128,6 +128,57 @@ python3 -m venv ~/lue-wslenv
 - 常用快捷键：`p` 播放/暂停，`[` / `]` 调速，`←` / `→` 翻页
 
 **支持格式：** `.epub` `.pdf` `.txt` `.docx` `.html` `.rtf` `.md`（不支持 `.mobi`，需先转换）
+
+---
+
+### 7. 声音克隆（GPT-SoVITS，可选）
+
+除默认的 Edge TTS 外，lue 支持接入 **GPT-SoVITS** 实现个性化声音克隆——只需提供 3-10 秒参考音频，即可用任意声音朗读书籍。
+
+**架构：**
+
+```
+Windows 主机                          WSL2（lue）
+┌─────────────────────────┐  HTTP:9880  ┌──────────────────────┐
+│ GPT-SoVITS API Server   │ ◄─────────► │ lue + gptsovits_tts  │
+│ api_v2.py（GPU 推理）    │            └──────────────────────┘
+└─────────────────────────┘
+```
+
+**启动 GPT-SoVITS 服务端（Windows PowerShell）：**
+
+```powershell
+cd E:\BaiduNetdiskDownload\GPT-SoVITS-v3lora-20250401
+runtime\python api_v2.py -a 0.0.0.0 -p 9880
+```
+
+**在 WSL 中配置参考音频：**
+
+```bash
+export GPTSOVITS_URL="http://$(ip route show default | awk '{print $3}'):9880"
+export GPTSOVITS_REF_AUDIO="E:\\your_voice_sample.wav"   # 3-10秒参考音频
+export GPTSOVITS_PROMPT_TEXT="参考音频中说的文字内容"
+export GPTSOVITS_PROMPT_LANG="zh"
+```
+
+**使用克隆声音朗读：**
+
+```bash
+# Edge TTS（默认，在线，快）
+lue /mnt/e/books/三体.epub
+
+# GPT-SoVITS（本地，声音克隆，高质量）
+lue --tts gptsovits /mnt/e/books/三体.epub
+```
+
+| | Edge TTS | GPT-SoVITS |
+|---|---|---|
+| 速度 | <1s/句 | 5-30s/句 |
+| 声音 | 预设音色 | **任意克隆** |
+| 网络 | 需要联网 | 完全本地 |
+| GPU | 不需要 | 需要 CUDA |
+
+> 项目地址：[E:\lue-main](E:\lue-main)，详细配置见 `docs/gptsovits/GPTSOVITS_SETUP.md`
 
 ---
 
