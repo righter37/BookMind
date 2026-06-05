@@ -10,6 +10,12 @@ index/
 .transcripts/
 eval_logs/
 
+# 评测：代码和 README 入库，但含书籍原文/书库清单/裁判记录的文件不传公开仓库（版权）
+eval/golden.jsonl
+eval/corpus_scan.json
+eval/judge_runs/
+eval/__pycache__/
+
 # 数据库和 Cookie
 *.db
 tools/.zlibrary_cookies.json

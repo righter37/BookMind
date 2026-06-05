@@ -1,0 +1,1399 @@
+{
+  "run_id": "20260605_121616",
+  "note": "baseline-chunk500-bgem3-rerankerbase",
+  "methods": [
+    "faiss",
+    "bm25",
+    "hybrid",
+    "rerank"
+  ],
+  "neighbor": 0,
+  "n_total": 344,
+  "n_books": 43,
+  "overall": {
+    "faiss": {
+      "Recall@1": 0.625,
+      "Recall@3": 0.8401,
+      "Recall@5": 0.8895
+    },
+    "bm25": {
+      "Recall@1": 0.6686,
+      "Recall@3": 0.8692,
+      "Recall@5": 0.9041
+    },
+    "hybrid": {
+      "Recall@1": 0.6744,
+      "Recall@3": 0.8953,
+      "Recall@5": 0.939
+    },
+    "rerank": {
+      "Recall@1": 0.7936,
+      "Recall@3": 0.9477,
+      "Recall@5": 0.968
+    }
+  },
+  "by_category": {
+    "科幻": {
+      "faiss": {
+        "Recall@1": 0.5,
+        "Recall@3": 0.875,
+        "Recall@5": 1.0
+      },
+      "bm25": {
+        "Recall@1": 0.5,
+        "Recall@3": 0.75,
+        "Recall@5": 1.0
+      },
+      "hybrid": {
+        "Recall@1": 0.375,
+        "Recall@3": 1.0,
+        "Recall@5": 1.0
+      },
+      "rerank": {
+        "Recall@1": 0.75,
+        "Recall@3": 1.0,
+        "Recall@5": 1.0
+      }
+    },
+    "文学": {
+      "faiss": {
+        "Recall@1": 0.5,
+        "Recall@3": 0.75,
+        "Recall@5": 0.8125
+      },
+      "bm25": {
+        "Recall@1": 0.5208,
+        "Recall@3": 0.7917,
+        "Recall@5": 0.8542
+      },
+      "hybrid": {
+        "Recall@1": 0.6042,
+        "Recall@3": 0.7917,
+        "Recall@5": 0.875
+      },
+      "rerank": {
+        "Recall@1": 0.7292,
+        "Recall@3": 0.875,
+        "Recall@5": 0.9167
+      }
+    },
+    "推理": {
+      "faiss": {
+        "Recall@1": 0.4688,
+        "Recall@3": 0.6875,
+        "Recall@5": 0.7188
+      },
+      "bm25": {
+        "Recall@1": 0.625,
+        "Recall@3": 0.8438,
+        "Recall@5": 0.8438
+      },
+      "hybrid": {
+        "Recall@1": 0.5625,
+        "Recall@3": 0.8125,
+        "Recall@5": 0.8438
+      },
+      "rerank": {
+        "Recall@1": 0.5938,
+        "Recall@3": 0.875,
+        "Recall@5": 0.875
+      }
+    },
+    "历史": {
+      "faiss": {
+        "Recall@1": 0.6964,
+        "Recall@3": 0.9107,
+        "Recall@5": 0.9643
+      },
+      "bm25": {
+        "Recall@1": 0.6964,
+        "Recall@3": 0.9286,
+        "Recall@5": 0.9464
+      },
+      "hybrid": {
+        "Recall@1": 0.7857,
+        "Recall@3": 0.9464,
+        "Recall@5": 0.9821
+      },
+      "rerank": {
+        "Recall@1": 0.8571,
+        "Recall@3": 0.9821,
+        "Recall@5": 0.9821
+      }
+    },
+    "科普": {
+      "faiss": {
+        "Recall@1": 0.75,
+        "Recall@3": 0.9,
+        "Recall@5": 0.95
+      },
+      "bm25": {
+        "Recall@1": 0.675,
+        "Recall@3": 0.875,
+        "Recall@5": 0.9
+      },
+      "hybrid": {
+        "Recall@1": 0.75,
+        "Recall@3": 0.925,
+        "Recall@5": 0.95
+      },
+      "rerank": {
+        "Recall@1": 0.875,
+        "Recall@3": 1.0,
+        "Recall@5": 1.0
+      }
+    },
+    "经济": {
+      "faiss": {
+        "Recall@1": 0.5625,
+        "Recall@3": 0.9167,
+        "Recall@5": 0.9583
+      },
+      "bm25": {
+        "Recall@1": 0.6458,
+        "Recall@3": 0.8125,
+        "Recall@5": 0.875
+      },
+      "hybrid": {
+        "Recall@1": 0.5417,
+        "Recall@3": 0.8958,
+        "Recall@5": 0.9583
+      },
+      "rerank": {
+        "Recall@1": 0.8542,
+        "Recall@3": 0.9583,
+        "Recall@5": 1.0
+      }
+    },
+    "心理": {
+      "faiss": {
+        "Recall@1": 0.675,
+        "Recall@3": 0.85,
+        "Recall@5": 0.875
+      },
+      "bm25": {
+        "Recall@1": 0.7,
+        "Recall@3": 0.9,
+        "Recall@5": 0.925
+      },
+      "hybrid": {
+        "Recall@1": 0.775,
+        "Recall@3": 0.95,
+        "Recall@5": 0.975
+      },
+      "rerank": {
+        "Recall@1": 0.825,
+        "Recall@3": 0.975,
+        "Recall@5": 1.0
+      }
+    },
+    "哲学": {
+      "faiss": {
+        "Recall@1": 0.6667,
+        "Recall@3": 0.7917,
+        "Recall@5": 0.875
+      },
+      "bm25": {
+        "Recall@1": 0.7917,
+        "Recall@3": 0.875,
+        "Recall@5": 0.875
+      },
+      "hybrid": {
+        "Recall@1": 0.6667,
+        "Recall@3": 0.8333,
+        "Recall@5": 0.9167
+      },
+      "rerank": {
+        "Recall@1": 0.7917,
+        "Recall@3": 0.9167,
+        "Recall@5": 0.9583
+      }
+    },
+    "传记": {
+      "faiss": {
+        "Recall@1": 0.75,
+        "Recall@3": 0.875,
+        "Recall@5": 0.9375
+      },
+      "bm25": {
+        "Recall@1": 0.875,
+        "Recall@3": 0.9375,
+        "Recall@5": 0.9375
+      },
+      "hybrid": {
+        "Recall@1": 0.6875,
+        "Recall@3": 1.0,
+        "Recall@5": 1.0
+      },
+      "rerank": {
+        "Recall@1": 0.8125,
+        "Recall@3": 0.9375,
+        "Recall@5": 1.0
+      }
+    },
+    "实用": {
+      "faiss": {
+        "Recall@1": 0.625,
+        "Recall@3": 0.8125,
+        "Recall@5": 0.8125
+      },
+      "bm25": {
+        "Recall@1": 0.5625,
+        "Recall@3": 0.875,
+        "Recall@5": 0.9375
+      },
+      "hybrid": {
+        "Recall@1": 0.6875,
+        "Recall@3": 0.875,
+        "Recall@5": 0.9375
+      },
+      "rerank": {
+        "Recall@1": 0.625,
+        "Recall@3": 0.9375,
+        "Recall@5": 0.9375
+      }
+    },
+    "散文": {
+      "faiss": {
+        "Recall@1": 0.6875,
+        "Recall@3": 0.8125,
+        "Recall@5": 0.875
+      },
+      "bm25": {
+        "Recall@1": 0.875,
+        "Recall@3": 1.0,
+        "Recall@5": 1.0
+      },
+      "hybrid": {
+        "Recall@1": 0.8125,
+        "Recall@3": 0.9375,
+        "Recall@5": 0.9375
+      },
+      "rerank": {
+        "Recall@1": 0.875,
+        "Recall@3": 1.0,
+        "Recall@5": 1.0
+      }
+    }
+  },
+  "by_book": {
+    "三体全集（带插图版）": {
+      "category": "科幻",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.75,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.375,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "平凡的世界": {
+      "category": "文学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "百年孤独": {
+      "category": "文学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "罪与罚": {
+      "category": "文学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.625,
+          "Recall@5": 0.75
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "战争与和平": {
+      "category": "文学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.5,
+          "Recall@5": 0.625
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "兄弟（余华）": {
+      "category": "文学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "追风筝的人": {
+      "category": "文学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.125,
+          "Recall@3": 0.625,
+          "Recall@5": 0.75
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "白夜行": {
+      "category": "推理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.625,
+          "Recall@5": 0.75
+        },
+        "bm25": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "解忧杂货店": {
+      "category": "推理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "法医秦明1尸语者": {
+      "category": "推理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "福尔摩斯探案全集": {
+      "category": "推理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.5,
+          "Recall@5": 0.5
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.5,
+          "Recall@5": 0.5
+        },
+        "hybrid": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.625,
+          "Recall@5": 0.625
+        },
+        "rerank": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        }
+      }
+    },
+    "明朝那些事儿": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "万历十五年": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "全球通史：从史前史到21世纪": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "中国大历史": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "枪炮、病菌与钢铁": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "丝绸之路：一部全新的世界史": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "易中天品三国": {
+      "category": "历史",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "时间简史": {
+      "category": "科普",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "万物简史": {
+      "category": "科普",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "从一到无穷大": {
+      "category": "科普",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "人类简史：从动物到上帝": {
+      "category": "科普",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "时间的形状": {
+      "category": "科普",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "薛兆丰经济学讲义": {
+      "category": "经济",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.5,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "曼昆经济学原理": {
+      "category": "经济",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "国富论": {
+      "category": "经济",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.625,
+          "Recall@5": 0.625
+        },
+        "hybrid": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "魔鬼经济学1": {
+      "category": "经济",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.25,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "怪诞行为学：可预测的非理性": {
+      "category": "经济",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "斯坦福极简经济学": {
+      "category": "经济",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "乌合之众：大众心理研究": {
+      "category": "心理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "思考，快与慢": {
+      "category": "心理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "自控力": {
+      "category": "心理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "梦的解析": {
+      "category": "心理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.5,
+          "Recall@5": 0.625
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "天才在左疯子在右": {
+      "category": "心理",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "西方哲学史": {
+      "category": "哲学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "中国哲学简史": {
+      "category": "哲学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "理想国": {
+      "category": "哲学",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.5,
+          "Recall@5": 0.75
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "hybrid": {
+          "Recall@1": 0.375,
+          "Recall@3": 0.625,
+          "Recall@5": 0.75
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "人类群星闪耀时": {
+      "category": "传记",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "苏东坡传": {
+      "category": "传记",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.75,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.875,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "正面管教": {
+      "category": "实用",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "bm25": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.875,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "优势谈判": {
+      "category": "实用",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.75
+        },
+        "bm25": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.75,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        }
+      }
+    },
+    "一只特立独行的猪": {
+      "category": "散文",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.875,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "bm25": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "rerank": {
+          "Recall@1": 0.75,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    },
+    "沉默的大多数": {
+      "category": "散文",
+      "n": 8,
+      "results": {
+        "faiss": {
+          "Recall@1": 0.5,
+          "Recall@3": 0.625,
+          "Recall@5": 0.75
+        },
+        "bm25": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        },
+        "hybrid": {
+          "Recall@1": 0.625,
+          "Recall@3": 0.875,
+          "Recall@5": 0.875
+        },
+        "rerank": {
+          "Recall@1": 1.0,
+          "Recall@3": 1.0,
+          "Recall@5": 1.0
+        }
+      }
+    }
+  }
+}
