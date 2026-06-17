@@ -6,6 +6,7 @@
 前端迎来更新
 <img width="3840" height="2158" alt="image" src="https://github.com/user-attachments/assets/d1774234-9dae-4ce9-9996-408d7d99f41f" />
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/14527c78-fbc1-4091-a5db-370ecc99df65" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/54dd4f12-6611-4de5-beb7-644034a39a87" />
 
 
 ## ✨ 项目亮点
