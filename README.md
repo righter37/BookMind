@@ -3,6 +3,10 @@
 > 基于 ReAct 架构的全链路听书 Agent：自动搜索 → 下载 → TTS 朗读 → RAG 问答，支持多模态图文检索、层次化实体摘要、Adaptive RAG 联网兜底，并留有 ESP32-S3 语音终端接口。
 
 ---
+前端迎来更新
+<img width="3840" height="2158" alt="image" src="https://github.com/user-attachments/assets/d1774234-9dae-4ce9-9996-408d7d99f41f" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/14527c78-fbc1-4091-a5db-370ecc99df65" />
+
 
 ## ✨ 项目亮点
 
